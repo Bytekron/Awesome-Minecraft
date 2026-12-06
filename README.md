@@ -665,6 +665,7 @@ Updated and checked 2026. Please contribute to keep this link list accurate and 
 
 - **[Misode Datapack Generators](https://misode.github.io/)** - Web tools for generating Minecraft datapacks.
 - **[MCStacker](https://mcstacker.net/)** - Tool for generating complex Minecraft commands.
+- **[MC Toolbox](https://mctoolbox.net/)** - Browser command generators for Java and Bedrock (/give, /summon, /execute) plus server.properties and start script generators, tested on real servers for each release.
 - **[Sandstone](https://github.com/sandstone-mc/sandstone)** - Framework for writing Minecraft datapacks in TypeScript.
 
 ---

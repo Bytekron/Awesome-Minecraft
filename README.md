@@ -647,6 +647,7 @@ Updated and checked 2026. Please contribute to keep this link list accurate and 
 ### Skin Tools
 
 - **[Minecraft Skin Viewer](https://github.com/bs-community/skinview3d)** - JavaScript library for rendering Minecraft skins in web applications.
+- **[MCSkinTools PFP Maker](https://mcskintools.com/minecraft-pfp-maker)** - Free browser tool for turning a player's Java profile skin or skin PNG into a 2D or 3D community avatar, with 1024x1024 PNG export.
 - **[SkinsRestorer](https://github.com/SkinsRestorer/SkinsRestorer)** - Plugin that allows offline-mode servers to use custom skins.
 - **[MineSkin](https://github.com/MineSkin/api.mineskin.org)** - API service used to generate Minecraft skins for plugins and applications.
 

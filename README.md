@@ -542,6 +542,7 @@ Updated and checked 2026. Please contribute to keep this link list accurate and 
 - **[mcstatus](https://github.com/Dinnerbone/mcstatus)** - Python library for querying Minecraft server status and player information.
 - **[mcping](https://github.com/ammaraskar/py-mcping)** - Tool for pinging and querying Minecraft servers.
 - **[Minecraft Exporter](https://github.com/dirien/minecraft_exporter)** - Prometheus exporter for Minecraft server metrics.
+- **[PingGuard](https://t.me/PingGuardAppBot?start=src_github)** - Telegram bot that monitors Minecraft Java and Bedrock servers (also Rust, CS2, GMod and FiveM) and sends down/up alerts, with uptime graphs, Pterodactyl auto-restart and a free trial.
 - **[Node Exporter](https://github.com/prometheus/node_exporter)** - Prometheus exporter used to monitor Linux servers hosting Minecraft.
 
 

@@ -473,6 +473,7 @@ Updated and checked 2026. Please contribute to keep this link list accurate and 
 - **[OpenGamePanel](https://github.com/OpenGamePanel/OGP-Agent)** - Open-source panel for managing multiple game servers.
 - **[Kubek Panel](https://github.com/kubek2/kubek-minecraft-dashboard)** - Lightweight Minecraft server management dashboard.
 - **[MCSManager](https://github.com/MCSManager/MCSManager)** - Modern Minecraft server management panel with web interface.
+- **[SeedHost](https://github.com/seedhost/seedhost)** - Free, open-source (MIT) desktop app that runs a Minecraft Java server on Windows or Linux and hands the world between hosts, one at a time, with verified snapshots.
 
 ---
 

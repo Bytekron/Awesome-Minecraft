@@ -658,6 +658,7 @@ Updated and checked 2026. Please contribute to keep this link list accurate and 
 - **[mc-server-runner](https://github.com/itzg/mc-server-runner)** - Script for automatically updating and running Minecraft servers.
 - **[Docker Minecraft Server](https://github.com/itzg/docker-minecraft-server)** - Docker container for running Minecraft servers with many configurable options.
 - **[Minecraft Server Launcher](https://github.com/williewillus/minecraft-launch-wrapper)** - Utility for launching and managing Minecraft servers.
+- **[GameServerLabs](https://gameserverlabs.com/tools/minecraft-ram-calculator/)** - Container-safe Minecraft RAM & JVM flag calculator (Java 21/25, 20 modpacks), Squad Ping lab, and renewal-price audit across 13 hosts.
 
 ---
 

@@ -501,6 +501,12 @@ Updated and checked 2026. Please contribute to keep this link list accurate and 
 - **GameDash** - Game server management platform used by hosting providers.
 - **CtrlPanel.gg** - Modern game server hosting panel.
 
+---
+
+### Hosting Providers
+
+- **[PepeHost](https://pepehost.eu/en/)** - Minecraft server hosting from Poland: weekly billing from €0.99, Ryzen 9 9950X servers in Warsaw with Anti-DDoS and a free 7-day test server.
+
 
 
 ## Monitoring / Analytics

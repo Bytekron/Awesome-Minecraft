@@ -438,6 +438,7 @@ Updated and checked 2026. Please contribute to keep this link list accurate and 
 - **MinecraftServersList** - Curated list of Minecraft multiplayer servers.
 - **MC-Servers** - Server directory with live player counts and server statistics.
 - **TopMinecraftServers** - Ranking platform for Minecraft servers.
+- **[NewMinecraftServers](https://newminecraftservers.net/)** - Free Java and Bedrock server list focused on newly launched servers, with live status checks and Minecraft tools.
 
 ### Voting / Ranking Platforms
 

@@ -100,6 +100,7 @@ Updated and checked 2026. Please contribute to keep this link list accurate and 
 - **[Ferrous](https://github.com/ferrumc-rs/ferrumc)** - A Minecraft server project written in Rust.
 - **[Valence](https://github.com/valence-rs/valence)** - A Rust framework for building custom Minecraft servers.
 - **[MCHPRS](https://github.com/MCHPR/MCHPRS)** - A fast Minecraft server implementation for redstone simulation and technical builds.
+- **[Rattlestone](https://github.com/PrivacyOnion/Rattlestone)** - An experimental Minecraft server written from scratch in Rattle, a Rust-like language with machine-checked proofs; 1.8-1.12.2 and 1.20.5-1.21.1 clients share one world on Windows and Linux.
 
 ### Legacy / Historical / Experimental Server Softwares
 
